@@ -1,0 +1,56 @@
+:root{
+    --background:rgb(0,0,0);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box) /* calcula las medidas del elemento*/
+}
+.contenedor{
+background: var(--background);
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.box-liquid{
+    position: relative;
+    background: var(--background);
+    border: 0.25ren solid var(--dark); /* esta variable tomara el color que hayas declarado en el root en la variable --dark*/
+    width: 20rem;
+    height: 30rem;
+    outline: 0;
+    overflow: hidden;
+}
+.box-liquid{
+    content: url(pibble.gif);
+height: 100%;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.box-liquid: ::after{
+    content: " ";
+    position: absolute;
+    background: var(--background);
+    height: 200%;
+    width: 200%;
+    bottom: -50%;
+    left: -50%;
+    border-radius: 40%;
+    animation: spin 10s ease-out infinite;
+}
+@keyframes spin {
+    0%{
+        transform: translate(0)rotate(0deg);
+    }100%{
+        transform: translate(-100%)rotate(-500deg);
+    }
+    
+}
